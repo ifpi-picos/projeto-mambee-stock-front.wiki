@@ -1,4 +1,3 @@
-| Sprint  |  Data de Inicio  | Data de Fim |
+| Sprint  |  Data de Inicio  | Data de Fim | Funcionalidade |
 | --- | --- |
-|  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
+| 1  |  ##/##/####  | ##/##/#### | Cadastro de Usuário |
