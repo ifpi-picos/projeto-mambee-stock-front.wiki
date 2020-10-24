@@ -1,7 +1,7 @@
 <h1>Visão Geral do Sistema</h1>
 
 <p>
-Este sistema tem como objetivo criar um controle de estoque para objetos presentes na Fabrica de Software Mambee do IFPI campus Picos, permitindo que coordenadores gerênciem com maior facilidade o fluxo de entrada e saida dos béns pertencentes a fabrica.
+Este sistema tem como objetivo criar um controle de estoque para objetos presentes na Fabrica de Software Mambee do IFPI campus Picos, permitindo que coordenadores gerenciem com maior facilidade o fluxo de entrada e saída dos bens pertencentes a fabrica.
 </p>
 
 <h1>Funcionalidades</h1>
@@ -17,6 +17,7 @@ A aplicação muda seu conteúdo baseado no tipo de login realizado, ocultando o
 
 | Sprint  |  Data de Inicio  | Data de Fim | Funcionalidade |
 | :---: | :---: | :---: | :---: |
-| 1  |  ##/##/####  | ##/##/#### | Cadastro de Usuário |
-| 2  |  ##/##/####  | ##/##/#### | Cadastro de Itens |
-| 3  |  ##/##/####  | ##/##/#### | Cadastro de Tabela de Itens |
+| 0  |  26/10/2020  | 09/10/2020 | Configurações iniciais do projeto
+| 1  |  26/10/2020  | 09/10/2020 | Cadastro de Usuário / Administradores |
+| 2  |  10/11/2020  | 24/11/2020 | Cadastro de Itens e apresentação dos itens |
+| 3  |  25/11/2020  | ##/##/2020 | Efetuar empréstimo e painel administrativo |
