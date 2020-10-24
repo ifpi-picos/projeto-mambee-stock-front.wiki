@@ -1,4 +1,3 @@
-<h1>Visão Geral do Sistema</h1>
 
 <p>
 Este sistema tem como objetivo criar um controle de estoque para objetos presentes na Fabrica de Software Mambee do IFPI campus Picos, permitindo que coordenadores gerenciem com maior facilidade o fluxo de entrada e saída dos bens pertencentes a fabrica.
