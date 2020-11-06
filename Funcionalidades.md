@@ -1,3 +1,9 @@
+
+## Lista das principais funcionalidades do sistema: 
+Manter Usuários (nome, email,matrícula, telefone e senha)
+Manter Fontes de Recursos (nome, descrição, responsável, data)
+Manter Bens (nome, descrição, origem, situação, estado do bem, responsável, posse)
+
 <h2>Cadastro de Itens</h2>
 Os coordenadores poderão cadastrar os itens presentes atualmente na Mambee, editar, excluir ou acrescentar novos itens.
 <h2>Tabela de Itens</h2>
